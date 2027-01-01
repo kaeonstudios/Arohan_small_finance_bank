@@ -1,0 +1,290 @@
+{
+  "brand": {
+    "name": "Aarohan Small Finance Bank",
+    "shortName": "Aarohan Bank",
+    "tagline": "Banking for a Better Tomorrow.",
+    "hq": "Aarohan Towers, Sector 17, Chandigarh, UT Chandigarh, India – 160017",
+    "tollFree": "1800-XXX-XXXX",
+    "altPhone": "+91 172 4XX XXXX",
+    "email": "care@aarohanbank.example",
+    "supportEmail": "support@aarohanbank.example",
+    "hours": "Monday – Saturday | 9:30 AM – 5:30 PM",
+    "officialUrl": "/en/digital-banking"
+  },
+  "nav": {
+    "searchPlaceholder": "Search accounts, loans, interest rates, branches, or insights...",
+    "searchLabel": "Search",
+    "netBanking": "Internet Banking",
+    "applyNow": "Apply Now",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "languageLabel": "Language",
+    "officialPortalNote": "Explore Aarohan Digital Banking"
+  },
+  "hero": {
+    "slides": [
+      {
+        "eyebrow": "BANKING THAT MOVES WITH YOU",
+        "heading": "Your ambitions deserve a stronger financial foundation.",
+        "description": "From everyday banking to your biggest milestones, discover financial solutions designed around your life, your business and your future.",
+        "primaryCta": "Explore Banking",
+        "primaryHref": "/personal-banking",
+        "secondaryCta": "Find a Branch",
+        "secondaryHref": "/branches",
+        "image": "/images/hero-family.jpg",
+        "imageAlt": "A North Indian family reviewing home plans together in a sunlit living room"
+      },
+      {
+        "eyebrow": "PARTNERING WITH ENTERPRISE",
+        "heading": "Financial support for businesses that move India forward.",
+        "description": "Empowering MSMEs, traders, and manufacturers with structured working capital, current accounts, and local relationship banking.",
+        "primaryCta": "Business Banking",
+        "primaryHref": "/business-banking",
+        "secondaryCta": "Enquire Now",
+        "secondaryHref": "/contact",
+        "image": "/images/hero-business.jpg",
+        "imageAlt": "An Indian small business owner in a modern manufacturing workshop"
+      },
+      {
+        "eyebrow": "BANKING FOR A BETTER TOMORROW",
+        "heading": "Make every rupee work towards tomorrow.",
+        "description": "Thoughtful fixed deposits, recurring savings, and senior citizen schemes crafted to protect and grow your family's hard-earned wealth.",
+        "primaryCta": "Explore Deposits",
+        "primaryHref": "/deposits",
+        "secondaryCta": "View Interest Rates",
+        "secondaryHref": "/interest-rates",
+        "image": "/images/hero-savings.jpg",
+        "imageAlt": "A senior North Indian couple enjoying morning tea on a sunlit veranda"
+      }
+    ],
+    "trustItems": [
+      "Sector 17, Chandigarh HQ",
+      "English & हिन्दी Support",
+      "Transparent Sample Rate Hub",
+      "Dedicated Security Centre"
+    ],
+    "prevSlide": "Previous slide",
+    "nextSlide": "Next slide"
+  },
+  "quickActions": {
+    "title": "Quick Banking",
+    "items": [
+      { "label": "Open Savings Account", "href": "/savings-accounts", "icon": "user-plus" },
+      { "label": "Apply for a Loan", "href": "/loans", "icon": "landmark" },
+      { "label": "Explore Fixed Deposits", "href": "/deposits", "icon": "piggy-bank" },
+      { "label": "Calculate EMI", "href": "/loans#calculator", "icon": "calculator" },
+      { "label": "Internet Banking", "href": "/digital-banking", "icon": "laptop" },
+      { "label": "Find a Branch", "href": "/branches", "icon": "map-pin" }
+    ]
+  },
+  "exploreBanking": {
+    "eyebrow": "RELATIONSHIP BANKING",
+    "title": "Designed around the people and enterprises we serve",
+    "cards": [
+      {
+        "tag": "Personal Banking",
+        "title": "Banking that supports every stage of life.",
+        "description": "Savings accounts, term deposits, housing loans, lockers, and debit cards tailored for families and individuals.",
+        "cta": "Explore Personal",
+        "href": "/personal-banking",
+        "image": "/images/hero-family.jpg"
+      },
+      {
+        "tag": "Business Banking",
+        "title": "Financial support for businesses that move India forward.",
+        "description": "Current accounts, MSME working capital, trade finance, bank guarantees, and merchant payment solutions.",
+        "cta": "Explore Business",
+        "href": "/business-banking",
+        "image": "/images/hero-business.jpg"
+      },
+      {
+        "tag": "NRI Banking",
+        "title": "Stay financially connected to India.",
+        "description": "Dedicated NRE & NRO accounts, term deposits, NRI loans, and seamless remittance support.",
+        "cta": "Explore NRI",
+        "href": "/nri-banking",
+        "image": "/images/nri-banking.jpg"
+      }
+    ]
+  },
+  "productsSection": {
+    "eyebrow": "LOAN PROMOTIONS",
+    "title": "The next chapter starts with the right support.",
+    "subtitle": "Explore secured and retail financing solutions built on transparent assessment and clear repayment schedules.",
+    "promoTitle": "Make Your Next Move Possible.",
+    "promoCta": "Explore Loan Options",
+    "exploreCta": "Learn More",
+    "viewAll": "View All Loans"
+  },
+  "digitalSection": {
+    "eyebrow": "DIGITAL BANKING",
+    "title": "Banking that moves at your pace.",
+    "description": "Manage accounts, transfer funds via NEFT/RTGS/IMPS, complete Re-KYC, pay bills, and handle tax payments seamlessly with Aarohan Mobile and Internet Banking.",
+    "cta": "Explore Digital Banking",
+    "mockupNotice": "Illustrative interface preview — do not enter real banking credentials",
+    "features": [
+      { "title": "Mobile Banking", "desc": "Aarohan Mobile app for balances, transfers, and card controls." },
+      { "title": "Internet Banking", "desc": "24×7 portal for statements, deposits, and tax payments." },
+      { "title": "Online Account Opening", "desc": "Paperless digital onboarding for new savings accounts." },
+      { "title": "Re-KYC & Updates", "desc": "Convenient digital KYC updates without branch queues." },
+      { "title": "Fund Transfers", "desc": "Instant IMPS, UPI, NEFT, and RTGS transfers anytime." },
+      { "title": "Bill & Tax Payments", "desc": "Pay utility bills, recharge, and direct/indirect taxes." }
+    ]
+  },
+  "depositsSection": {
+    "eyebrow": "DEPOSITS & SAVINGS",
+    "title": "Make every rupee work towards tomorrow.",
+    "description": "Plan with certainty using Savings Accounts, Fixed Deposits, Recurring Deposits, Cumulative, Monthly/Quarterly payout, and Tax Saver deposits.",
+    "rateNote": "Indicative rates for illustration only. Visit the Interest Rates Hub for full details.",
+    "cta": "Explore All Deposits",
+    "schemes": [
+      { "title": "Savings Accounts", "desc": "Everyday liquidity with tiered sample interest options." },
+      { "title": "Fixed & Cumulative Deposits", "desc": "Lump-sum growth with quarterly compounding." },
+      { "title": "Monthly & Quarterly Payout", "desc": "Regular interest income for household cash flow." },
+      { "title": "Recurring & Tax Saver FD", "desc": "Disciplined monthly savings and 5-year 80C deposits." }
+    ]
+  },
+  "loansSection": {
+    "eyebrow": "SECURED & RETAIL LENDING",
+    "title": "The next chapter starts with the right support.",
+    "description": "Disciplined, relationship-led underwriting for homes, gold, personal milestones, vehicles, MSMEs, agriculture, and property.",
+    "cta": "Explore All Loans",
+    "categories": [
+      { "title": "Home Loans", "desc": "For home purchase, construction, and renovation." },
+      { "title": "Vehicle Loans", "desc": "Financing for new and pre-owned vehicles." },
+      { "title": "Gold Loans", "desc": "Quick liquidity against gold ornaments with safe custody." },
+      { "title": "Personal Loans", "desc": "Structured support for education, medical, or family needs." },
+      { "title": "Loan Against Property", "desc": "Unlock property value for personal or business expansion." },
+      { "title": "Business & MSME Financing", "desc": "Working capital, machinery, and business term loans." }
+    ]
+  },
+  "whyCapital": {
+    "eyebrow": "WHY AAROHAN SMALL FINANCE BANK",
+    "title": "Institutional clarity rooted in regional trust",
+    "description": "Headquartered in Sector 17, Chandigarh, Aarohan Small Finance Bank combines attentive local branch relationships with modern digital convenience.",
+    "cta": "Our Story & Leadership",
+    "pillars": [
+      { "title": "Relationship Heritage", "desc": "Built around long-term trust with North Indian families and businesses." },
+      { "title": "Regional Presence", "desc": "Serving Chandigarh, Punjab, Haryana, Delhi NCR, and Rajasthan." },
+      { "title": "Retail & Secured Focus", "desc": "Structured credit backed by transparent valuation and clear terms." },
+      { "title": "Financial Inclusion", "desc": "Accessible branches bringing formal banking closer to semi-urban communities." },
+      { "title": "Modern Digital Services", "desc": "Aarohan Mobile, Internet Banking, Online Re-KYC, and 24×7 payments." },
+      { "title": "Business & MSME Partner", "desc": "Dedicated support for traders, agro-industries, and manufacturers." }
+    ]
+  },
+  "impactSection": {
+    "eyebrow": "FINANCIAL IMPACT",
+    "title": "Empowering North India's real economy",
+    "description": "From fertile agricultural belts to bustling industrial clusters, our branches serve the people who build regional prosperity.",
+    "areas": [
+      { "title": "Agriculture", "desc": "Kisan Credit Cards and seasonal crop & allied agri finance." },
+      { "title": "MSMEs", "desc": "Machinery, inventory, and working capital for local enterprises." },
+      { "title": "Small Businesses", "desc": "Current accounts, POS, and merchant payment solutions." },
+      { "title": "Families", "desc": "Safe savings, term deposits, and housing finance." },
+      { "title": "Entrepreneurs", "desc": "Guidance and structured credit for emerging ventures." },
+      { "title": "Rural Communities", "desc": "Accessible branches and financial literacy outreach." }
+    ]
+  },
+  "branchSection": {
+    "eyebrow": "BRANCH NETWORK",
+    "title": "Find a branch near you",
+    "description": "Search our branches across Chandigarh, Punjab, Haryana, Delhi, and Rajasthan.",
+    "searchPlaceholder": "Search by city, branch name, or PIN code...",
+    "allStates": "All States / UTs",
+    "allCities": "All Cities",
+    "hqBadge": "Headquarters",
+    "ifscLabel": "IFSC",
+    "hoursLabel": "Hours",
+    "directions": "Get Directions",
+    "noResults": "No branches matched your filter. Try clearing the search or selecting another state.",
+    "viewAll": "Open Full Branch Locator"
+  },
+  "insightsSection": {
+    "eyebrow": "NEWS & FINANCIAL LITERACY",
+    "title": "Perspectives on money, security & growth",
+    "readMore": "Read Article",
+    "viewAll": "View All Insights"
+  },
+  "finalCta": {
+    "title": "Banking built around your ambitions.",
+    "description": "Explore transparent products or speak with our customer support team across North India.",
+    "primary": "Explore Products",
+    "secondary": "Contact Us"
+  },
+  "calculators": {
+    "emi": {
+      "title": "EMI Calculator",
+      "subtitle": "Plan your monthly loan commitment",
+      "amount": "Loan Amount",
+      "rate": "Indicative Interest Rate (% p.a.)",
+      "tenure": "Loan Tenure",
+      "monthsUnit": "Months",
+      "yearsUnit": "Years",
+      "monthlyEmi": "Estimated Monthly EMI",
+      "principal": "Principal Amount",
+      "totalInterest": "Total Interest Payable",
+      "totalRepayment": "Total Repayment"
+    },
+    "fd": {
+      "title": "Fixed Deposit Calculator",
+      "subtitle": "Estimate maturity value with custom compounding",
+      "amount": "Deposit Amount",
+      "rate": "Indicative Interest Rate (% p.a.)",
+      "tenure": "Tenure (Months)",
+      "compounding": "Compounding Frequency",
+      "quarterlyComp": "Quarterly",
+      "halfYearlyComp": "Half-Yearly",
+      "yearlyComp": "Yearly",
+      "payoutType": "Interest Payout",
+      "cumulative": "Cumulative (At Maturity)",
+      "quarterly": "Quarterly Payout",
+      "monthly": "Monthly Payout",
+      "maturityValue": "Estimated Maturity Value",
+      "interestEarned": "Estimated Interest Earned",
+      "periodicPayout": "Estimated Periodic Payout"
+    },
+    "rd": {
+      "title": "Recurring Deposit Calculator",
+      "subtitle": "Plan systematic monthly savings",
+      "monthlyDeposit": "Monthly Deposit",
+      "rate": "Indicative Interest Rate (% p.a.)",
+      "tenure": "Tenure (Months)",
+      "maturityValue": "Estimated Maturity Value",
+      "totalInvestment": "Total Amount Deposited",
+      "estimatedInterest": "Estimated Interest Earned"
+    },
+    "affordability": {
+      "title": "Loan Affordability Calculator",
+      "subtitle": "Estimate your indicative borrowing capacity",
+      "monthlyIncome": "Net Monthly Income",
+      "existingObligations": "Existing Monthly EMIs / Obligations",
+      "rate": "Indicative Interest Rate (% p.a.)",
+      "tenure": "Preferred Tenure (Years)",
+      "affordableEmi": "Estimated Affordable EMI",
+      "indicativeLoan": "Indicative Eligible Loan Amount"
+    },
+    "disclaimer": "Calculations are mathematical estimates for planning purposes only. Actual figures depend on prevailing bank rates and product terms."
+  },
+  "forms": {
+    "fullName": "Full Name",
+    "email": "Email Address",
+    "phone": "Mobile Number",
+    "city": "City / State",
+    "topic": "Enquiry Topic",
+    "message": "Your Message",
+    "submit": "Submit Enquiry",
+    "submitting": "Submitting...",
+    "successTitle": "Enquiry Recorded",
+    "successBody": "Thank you for submitting your enquiry. Our support team will review your request during working hours (Monday–Saturday, 9:30 AM–5:30 PM).",
+    "demoNotice": "For your security, never enter passwords, OTPs, PINs, or card numbers in enquiry forms.",
+    "errors": {
+      "name": "Please enter your full name (at least 2 characters).",
+      "email": "Please enter a valid email address.",
+      "phone": "Please enter a valid 10-digit Indian mobile number.",
+      "message": "Please enter a brief message (at least 10 characters)."
+    }
+  },
+  "footer": {
+    "demoCredit": "Fictional Banking Website Concept | Not a Real Financial Institution | Designed by Kaeon"
+  }
+}
